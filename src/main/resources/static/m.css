@@ -1,0 +1,41 @@
+/* Full-page gradient */
+body {
+    min-height: 100vh;                /* Full height */
+    margin: 0;                         /* Remove default spacing */
+    display: flex;                     /* Flex layout to center content */
+    justify-content: center;           /* Center horizontally */
+    align-items: center;               /* Center vertically */
+    background: linear-gradient(to right, black, white);
+    font-family: Arial, sans-serif;
+    color: #fff;                       /* White text for contrast */
+}
+.container{
+    text-align: center;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 40px 60px;
+    border-radius: 15px;
+    box-shadow: 0px 6px 25px rgba(0,0,0,0.6);
+}
+
+/* Center the div content */
+div {
+    text-align: center;
+}
+
+/* Style buttons */
+button {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.2); /* semi-transparent */
+    color: black;
+    transition: background 0.3s, color 0.3s;
+}
+
+button:hover {
+    background: rgba(255, 255, 255, 0.8);
+    color: black;
+}

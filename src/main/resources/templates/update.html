@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="update.css">
+<meta charset="UTF-8">
+<title>Update Mood Record</title>
+</head>
+<body>
+    <div align="center">
+        <h1>Update Mood Record</h1>
+        <form action="/update" method="post">
+            <input type="hidden" name="id" th:value="${mood.id}"><br><br>
+            <input type="date" name="date" th:value="${#temporals.format(mood.date, 'yyyy-MM-dd')}">
+            <input type="text" name="name" th:value="${mood.name}">
+            <input type="text" name="mood" th:value="${mood.mood}">
+            <input type="number" name="intensity" th:value="${mood.intensity}">
+            <input type="text" name="notes" th:value="${mood.notes}">
+            <input type="text" name="activity" th:value="${mood.activity}">
+            <input type="text" name="weather" th:value="${mood.weather}">
+
+            
+            <!-- Mood Rating (radio buttons) -->
+           Mood Rating: 
+            <input type="radio" name="rating" value="1" th:checked="${mood.rating == 1}"> 😡
+            <input type="radio" name="rating" value="2" th:checked="${mood.rating == 2}"> 😒
+            <input type="radio" name="rating" value="3" th:checked="${mood.rating == 3}"> 🫥
+            <input type="radio" name="rating" value="4" th:checked="${mood.rating == 4}"> 🤗
+            <input type="radio" name="rating" value="5" th:checked="${mood.rating == 5}"> 😍
+            <br><br>
+            
+            <button type="submit">Update</button>
+        </form>
+    </div>
+</body>
+</html>

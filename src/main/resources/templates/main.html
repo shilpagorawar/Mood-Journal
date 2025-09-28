@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Mood Database</title>
+    <!-- Correct way to load CSS from static folder -->
+     
+</head>
+<link rel="stylesheet" href="m.css">
+<body >
+<div align="center" class="container">
+    <b><h1>𝓜𝓸𝓸𝓭 𝓓𝓪𝓽𝓪𝓫𝓪𝓼𝓮</h1></b>
+    <a href="/insert"><button>Mood Records</button></a>
+    <a href="/fetch"><button>Track Records</button></a>
+</div>
+
+<script th:inline="javascript" th:if="${message}">
+    alert([[${message}]]);
+</script>
+</body>
+</html>
