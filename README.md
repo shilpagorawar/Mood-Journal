@@ -15,7 +15,7 @@ A simple application to track and analyze your daily moods. This project allows 
 
 ## 🛠️ Tech Stack  
 - **Backend**: Java (Spring Boot / JPA)  
-- **Frontend**: HTML, CSS (or any UI you used)  
+- **Frontend**: HTML, CSS
 - **Database**: MySQL (based on your setup)  
 
 ---
