@@ -25,7 +25,7 @@ A simple application to track and analyze your daily moods. This project allows 
 ### Prerequisites  
 - Java 17+  
 - Maven  
-- MySQL (or any configured database)  
+- MySQL 
 
 ### Steps to Run  
 1. Clone the repository:  
